@@ -1,19 +1,7 @@
 {
   "variants": {
-    "facing=north": {
+    "": {
       "model": "stellartech:block/coal_generator"
-    },
-    "facing=east": {
-      "model": "stellartech:block/coal_generator",
-      "y": 90
-    },
-    "facing=south": {
-      "model": "stellartech:block/coal_generator",
-      "y": 180
-    },
-    "facing=west": {
-      "model": "stellartech:block/coal_generator",
-      "y": 270
     }
   }
 }
