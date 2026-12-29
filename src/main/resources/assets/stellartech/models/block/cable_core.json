@@ -1,41 +1,44 @@
 {
-  "parent": "minecraft:block/block",
-  "textures": {
-    "all": "stellartech:block/cable",
-    "particle": "stellartech:block/cable"
-  },
-  "elements": [
-    {
-      "from": [
-        5,
-        5,
-        5
-      ],
-      "to": [
-        11,
-        11,
-        11
-      ],
-      "faces": {
-        "north": {
-          "texture": "#all"
-        },
-        "south": {
-          "texture": "#all"
-        },
-        "east": {
-          "texture": "#all"
-        },
-        "west": {
-          "texture": "#all"
-        },
-        "up": {
-          "texture": "#all"
-        },
-        "down": {
-          "texture": "#all"
-        }
-      }
+ "parent": "minecraft:block/block",
+ "ambientocclusion": false,
+ "textures": {
+  "cable": "stellartech:block/cable",
+  "cable_band": "stellartech:block/cable_band",
+  "cable_metal": "stellartech:block/cable_metal",
+  "particle": "stellartech:block/cable"
+ },
+ "elements": [
+  {
+   "from": [
+    5,
+    5,
+    5
+   ],
+   "to": [
+    11,
+    11,
+    11
+   ],
+   "faces": {
+    "north": {
+     "texture": "#cable_metal"
+    },
+    "south": {
+     "texture": "#cable_metal"
+    },
+    "east": {
+     "texture": "#cable_metal"
+    },
+    "west": {
+     "texture": "#cable_metal"
+    },
+    "up": {
+     "texture": "#cable_metal"
+    },
+    "down": {
+     "texture": "#cable_metal"
     }
-  ]
+   }
+  }
+ ]
 }
