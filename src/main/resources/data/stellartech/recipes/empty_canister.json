@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " P ",
+    "P P",
+    "PPP"
+  ],
+  "key": {
+    "P": {
+      "item": "stellartech:iron_plate"
+    }
+  },
+  "result": {
+    "item": "stellartech:empty_canister",
+    "count": 1
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "TXT",
+    "GMG",
+    "TXT"
+  ],
+  "key": {
+    "T": {
+      "item": "stellartech:titanium_plate"
+    },
+    "X": {
+      "item": "stellartech:circuit"
+    },
+    "G": {
+      "item": "minecraft:glass"
+    },
+    "M": {
+      "item": "stellartech:machine_frame"
+    }
+  },
+  "result": {
+    "item": "stellartech:fusion_reactor",
+    "count": 1
+  }
+}

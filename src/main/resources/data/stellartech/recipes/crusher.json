@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "FFF",
+    "RMR"
+  ],
+  "key": {
+    "F": {
+      "item": "minecraft:flint"
+    },
+    "R": {
+      "item": "minecraft:redstone"
+    },
+    "M": {
+      "item": "stellartech:machine_frame"
+    }
+  },
+  "result": {
+    "item": "stellartech:crusher",
+    "count": 1
+  }
+}

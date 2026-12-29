@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "PBP",
+    "XMX",
+    "PPP"
+  ],
+  "key": {
+    "P": {
+      "item": "stellartech:iron_plate"
+    },
+    "B": {
+      "item": "minecraft:bucket"
+    },
+    "X": {
+      "item": "stellartech:circuit"
+    },
+    "M": {
+      "item": "stellartech:machine_frame"
+    }
+  },
+  "result": {
+    "item": "stellartech:refinery",
+    "count": 1
+  }
+}

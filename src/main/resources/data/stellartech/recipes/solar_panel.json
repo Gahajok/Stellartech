@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "GGG",
+    "PXP",
+    "PCP"
+  ],
+  "key": {
+    "G": {
+      "item": "minecraft:glass"
+    },
+    "P": {
+      "item": "stellartech:iron_plate"
+    },
+    "X": {
+      "item": "stellartech:circuit"
+    },
+    "C": {
+      "item": "stellartech:cable"
+    }
+  },
+  "result": {
+    "item": "stellartech:solar_panel",
+    "count": 1
+  }
+}

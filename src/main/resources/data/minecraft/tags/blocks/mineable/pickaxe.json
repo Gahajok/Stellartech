@@ -1,0 +1,17 @@
+{
+  "values": [
+    "stellartech:titanium_ore",
+    "stellartech:deepslate_titanium_ore",
+    "stellartech:moon_titanium_ore",
+    "stellartech:helium_ore",
+    "stellartech:moon_stone",
+    "stellartech:coal_generator",
+    "stellartech:solar_panel",
+    "stellartech:fusion_reactor",
+    "stellartech:crusher",
+    "stellartech:compressor",
+    "stellartech:refinery",
+    "stellartech:oxygen_filler",
+    "stellartech:oxygen_generator"
+  ]
+}

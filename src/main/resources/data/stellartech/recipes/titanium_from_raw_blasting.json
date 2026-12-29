@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:blasting",
+  "ingredient": {
+    "item": "stellartech:raw_titanium"
+  },
+  "result": "stellartech:titanium_ingot",
+  "experience": 1.0,
+  "cookingtime": 100
+}

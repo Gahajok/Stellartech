@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " T ",
+    "TXT",
+    "TFT"
+  ],
+  "key": {
+    "T": {
+      "item": "stellartech:titanium_plate"
+    },
+    "X": {
+      "item": "stellartech:circuit"
+    },
+    "F": {
+      "item": "minecraft:furnace"
+    }
+  },
+  "result": {
+    "item": "stellartech:rocket",
+    "count": 1
+  }
+}

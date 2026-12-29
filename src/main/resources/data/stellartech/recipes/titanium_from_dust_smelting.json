@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:smelting",
+  "ingredient": {
+    "item": "stellartech:titanium_dust"
+  },
+  "result": "stellartech:titanium_ingot",
+  "experience": 0.5,
+  "cookingtime": 200
+}

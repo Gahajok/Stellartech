@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "PGP",
+    "XMX",
+    "PPP"
+  ],
+  "key": {
+    "P": {
+      "item": "stellartech:iron_plate"
+    },
+    "G": {
+      "item": "minecraft:glass"
+    },
+    "X": {
+      "item": "stellartech:circuit"
+    },
+    "M": {
+      "item": "stellartech:machine_frame"
+    }
+  },
+  "result": {
+    "item": "stellartech:oxygen_filler",
+    "count": 1
+  }
+}

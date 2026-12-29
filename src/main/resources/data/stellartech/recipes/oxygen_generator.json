@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "TGT",
+    "XMX",
+    "TTT"
+  ],
+  "key": {
+    "T": {
+      "item": "stellartech:titanium_plate"
+    },
+    "G": {
+      "item": "minecraft:glass"
+    },
+    "X": {
+      "item": "stellartech:circuit"
+    },
+    "M": {
+      "item": "stellartech:machine_frame"
+    }
+  },
+  "result": {
+    "item": "stellartech:oxygen_generator",
+    "count": 1
+  }
+}

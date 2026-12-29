@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "side": "stellartech:block/coal_generator",
+    "top": "stellartech:block/machine_side",
+    "bottom": "stellartech:block/machine_side"
+  }
+}

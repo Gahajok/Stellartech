@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "T T",
+    "TXT",
+    "TTT"
+  ],
+  "key": {
+    "T": {
+      "item": "stellartech:titanium_plate"
+    },
+    "X": {
+      "item": "stellartech:circuit"
+    }
+  },
+  "result": {
+    "item": "stellartech:space_chestplate",
+    "count": 1
+  }
+}

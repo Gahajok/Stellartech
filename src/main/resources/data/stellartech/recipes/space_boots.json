@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "T T",
+    "T T"
+  ],
+  "key": {
+    "T": {
+      "item": "stellartech:titanium_plate"
+    }
+  },
+  "result": {
+    "item": "stellartech:space_boots",
+    "count": 1
+  }
+}
