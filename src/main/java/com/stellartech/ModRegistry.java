@@ -62,7 +62,7 @@ public final class ModRegistry {
         for (MachineType type : MachineType.values()) {
             MACHINES.add(block(type.id, () -> new MachineBlock(type,
                     BlockBehaviour.Properties.of().mapColor(MapColor.METAL).strength(3.0F, 6.0F)
-                            .sound(SoundType.METAL).requiresCorrectToolForDrops())));
+                            .sound(SoundType.METAL).requiresCorrectToolForDrops().noOcclusion())));
         }
     }
 
